@@ -1,8 +1,10 @@
 # Auto Compact (your window, your rules)
 
+> **Retired.** OpenCode v2 provides native compaction (`compaction.auto` + `compaction.buffer`). This plugin targets the v1 API, is not ported to v2, and is not deployed. The source remains for historical reference.
+
 ![Version](https://img.shields.io/badge/version-0.1.8-blue)
 ![License](https://img.shields.io/badge/license-AGPL%203.0-blue)
-![OpenCode v1](https://img.shields.io/badge/OpenCode-v1-purple)
+![Status](https://img.shields.io/badge/status-retired-lightgrey)
 
 > Your context hits the ceiling. OpenCode picks the moment and your expensive working model pays for the summary? Not anymore!
 
@@ -67,6 +69,8 @@ flowchart TD
 **One place to pick the summarizer.** Set `agent.compaction.model` in `opencode.jsonc` once; it applies to this plugin, manual `/compact` and any native path.
 
 ## 🚀 Installation
+
+> **Do not install on OpenCode v2.** Use native compaction (`compaction.auto: true`, `compaction.buffer`) instead. The commands below are kept for the v1 history only.
 
 ```bash
 cp auto-compact.ts ~/.config/opencode/plugins/auto-compact.ts
